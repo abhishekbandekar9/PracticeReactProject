@@ -23,6 +23,7 @@ import ReduxExmaple from './ReduxExmaple.jsx';
 import 'bootstrap/dist/css/bootstrap.min.css';
 import 'bootstrap/dist/js/bootstrap.bundle.min.js';
 
+
 const Userlazy=lazy(()=> import('./UserlazyComp.jsx'))
 function App() {
  const collage=['mpes','mahatma phule']
